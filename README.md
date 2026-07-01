@@ -4,7 +4,7 @@ Submitted by: **Hevander Da Costa**
 
 About this web app: **DIY Books is a custom book personalizer. Users design their own book — choosing cover type, cover color, size, page style, and extras — while a live visual preview and running price update with every selection. Finished designs are saved to a PostgreSQL database, and users can browse, edit, and delete their creations. Impossible combinations (like a leather-bound pocket book) are blocked early and rejected on submit with a clear message.**
 
-Time spent: **X** hours
+Time spent: **2** hours
 
 ## Tech Stack
 
@@ -96,7 +96,10 @@ Here's a walkthrough of implemented features:
 
 
 
-<img width="612" height="360" alt="Screen%20Recording%20-%20Jul%201%2C%202026-2" src="https://github.com/user-attachments/assets/963e80be-1acf-42fa-a4c4-bf4b45cae560" />
+
+
+https://github.com/user-attachments/assets/3b852e95-805d-40ca-86f9-1c4023931f21
+
 
 
 
