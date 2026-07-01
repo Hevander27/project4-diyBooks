@@ -94,7 +94,11 @@ client/
 
 Here's a walkthrough of implemented features:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+
+
+<img width="612" height="360" alt="Screen%20Recording%20-%20Jul%201%2C%202026-2" src="https://github.com/user-attachments/assets/963e80be-1acf-42fa-a4c4-bf4b45cae560" />
+
+
 
 <!-- Replace the link above with your own GIF. -->
 GIF created with ...  GIF tool here
