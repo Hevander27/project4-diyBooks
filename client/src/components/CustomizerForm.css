@@ -1,0 +1,143 @@
+.customizer {
+  display: flex;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.customizer__preview {
+  flex: 1 1 340px;
+  position: sticky;
+  top: 20px;
+  background: #fffdf7;
+  border: 2px solid #1f2a52;
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.customizer__price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 22px;
+  border-top: 2px dashed #d9c79c;
+  font-size: 18px;
+  color: #1f2a52;
+}
+
+.customizer__price strong {
+  font-size: 30px;
+}
+
+.customizer__form {
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field__label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1f2a52;
+}
+
+.customizer__form input[type='text'] {
+  padding: 12px 14px;
+  border: 2px solid #1f2a52;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.options-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  background: #fff;
+  border: 2px solid #1f2a52;
+  color: #1f2a52;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.chip:hover:not(:disabled) {
+  background: rgba(31, 42, 82, 0.08);
+}
+
+.chip--active {
+  background: #1f2a52;
+  color: #fff;
+}
+
+.chip--blocked,
+.chip:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px #ccc;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.swatch--active {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 3px #1f2a52;
+}
+
+.customizer__error {
+  background: #fdecef;
+  border: 1px solid #e41085;
+  color: #b00b4f;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.customizer__submit {
+  background: #e41085;
+  color: #fff;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.customizer__submit:hover {
+  background: #c40d72;
+}

@@ -1,0 +1,79 @@
+.book-card {
+  width: 300px;
+  background: #fffdf7;
+  border: 2px solid #1f2a52;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 8px 8px 0 rgba(31, 42, 82, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.book-card__preview {
+  background: #f3ecdd;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.book-card__body {
+  padding: 16px 18px 20px;
+}
+
+.book-card__body h3 {
+  margin: 0 0 6px;
+  color: #1f2a52;
+  font-size: 20px;
+}
+
+.book-card__specs {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+.book-card__extras {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #7a5b14;
+}
+
+.book-card__price {
+  margin: 0 0 14px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #e41085;
+}
+
+.book-card__actions {
+  display: flex;
+  gap: 10px;
+}
+
+.book-card__edit,
+.book-card__delete {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid #1f2a52;
+}
+
+.book-card__edit {
+  background: #1f2a52;
+  color: #fff;
+}
+
+.book-card__delete {
+  background: #fff;
+  color: #b00b4f;
+  border-color: #e41085;
+}
+
+.book-card__delete:hover {
+  background: #fdecef;
+}

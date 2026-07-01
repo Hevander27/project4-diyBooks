@@ -1,0 +1,89 @@
+.App {
+  padding-bottom: 60px;
+}
+
+.site-header {
+  border-bottom: 3px solid #1f2a52;
+  margin-bottom: 30px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.header-left img {
+  height: 52px;
+}
+
+.header-left h1 {
+  font-size: 32px;
+  color: #1f2a52;
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  gap: 10px;
+}
+
+.navBtn {
+  background: #fff;
+  border: 3px solid #1f2a52;
+  border-radius: 16px;
+  color: #1f2a52;
+  cursor: pointer;
+  padding: 10px 16px;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.navBtn--active,
+.navBtn:hover {
+  background: #1f2a52;
+  color: #fff;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page__title {
+  text-align: center;
+  font-size: 34px;
+  color: #1f2a52;
+  margin: 0 0 8px;
+}
+
+.page__subtitle {
+  text-align: center;
+  color: #555;
+  margin: 0 0 28px;
+}
+
+.page__subtitle a {
+  color: #e41085;
+  font-weight: 700;
+}
+
+.status-message {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+}
